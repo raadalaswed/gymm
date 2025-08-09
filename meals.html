@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الوجبات</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #0d0d0d; color: white; padding-bottom: 60px; }
+  </style>
+</head>
+<body>
+
+  <header class="bg-red-600 p-4 text-center text-xl font-bold">
+    🍽️ وجبات اليوم
+  </header>
+
+  <main class="p-4">
+    <div class="mb-6">
+      <label class="block mb-1">اسم الوجبة:</label>
+      <input type="text" placeholder="مثلاً: بيض + خبز" class="w-full p-2 rounded bg-gray-900 text-white border border-gray-700" />
+    </div>
+    <div class="mb-6">
+      <label class="block mb-1">السعرات الحرارية:</label>
+      <input type="number" placeholder="مثلاً: 350" class="w-full p-2 rounded bg-gray-900 text-white border border-gray-700" />
+    </div>
+    <button class="bg-red-500 hover:bg-red-400 text-white px-4 py-2 rounded w-full">➕ إضافة وجبة</button>
+
+    <hr class="my-6 border-gray-700" />
+
+    <h2 class="text-lg font-bold mb-3">الوجبات المسجلة:</h2>
+    <ul class="space-y-3">
+      <li class="bg-gray-800 p-3 rounded flex justify-between">
+        <span>شوفان بالحليب</span>
+        <span class="text-red-400">250 كالوري</span>
+      </li>
+      <li class="bg-gray-800 p-3 rounded flex justify-between">
+        <span>صدر دجاج + أرز</span>
+        <span class="text-red-400">500 كالوري</span>
+      </li>
+    </ul>
+  </main>
+
+  <nav class="bg-red-600 fixed bottom-0 w-full flex justify-around p-3 text-2xl">
+    <a href="index.html" class="text-white">🏠</a>
+    <a href="workouts.html" class="text-white">🏋️‍♂️</a>
+    <a href="meals.html" class="text-white">🍽️</a>
+    <a href="stats.html" class="text-white">📊</a>
+    <a href="profile.html" class="text-white">👤</a>
+  </nav>
+
+</body>
+</html>
